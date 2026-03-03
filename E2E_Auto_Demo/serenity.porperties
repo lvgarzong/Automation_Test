@@ -1,0 +1,15 @@
+webdriver.driver=chrome
+webdriver.chrome.driver=src/test/resources/driver/chromedriver.exe
+serenity.project.name = Demo Project using Serenity and Cucumber
+chrome.switches=--incognito;--start-maximized;--disable-notifications;--disable-extensions;--no-default-browser-check;--no-first-run;--disable-infobars
+
+chrome.preferences.credentials_enable_service=false
+chrome.preferences.profile.password_manager_enabled=false
+chrome.preferences.profile.password_manager_leak_detection=false
+
+webdriver.timeouts.implicitlywait = 10000
+serenity.take.screenshots=AFTER_EACH_STEP
+serenity.verbose.steps=FALSE
+serenity.report.encoding=UTF8
+feature.file.encoding =UTF8
+serenity.test.root=net.thucydides.showcase.cucumber.junit

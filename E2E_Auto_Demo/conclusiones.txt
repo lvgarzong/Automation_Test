@@ -1,0 +1,18 @@
+El desarrollo de este proyecto de automatización E2E permitió aplicar el patrón Screenplay para construir pruebas más estructuradas, legibles, mantenibles y escalables.
+
+A lo largo del proceso se implementaron diferentes componentes clave —Tasks, Interactions, Questions y mapeo de elementos (UI)— que en conjunto conformaron un flujo sólido desde el login hasta la verificación final del mensaje de confirmación del pedido.
+Durante la implementación, uno de los aprendizajes principales fue la importancia de desacoplar la lógica de interacción en pequeñas unidades como Tasks reutilizables. Esto permitió construir un flujo que agrega productos al carrito, completa el proceso de checkout y valida el mensaje final, sin depender de estructuras rígidas como PageObjects tradicionales.
+Además, la separación de los elementos de interfaz en clases dedicadas aportó claridad y facilidad de mantenimiento, especialmente al trabajar con localizadores definidos por atributos data-test, los cuales demostraron ser los más estables y apropiados para pruebas automatizadas.
+Otro aspecto relevante fue la configuración del navegador. Fue necesario ajustar opciones de Chrome para ejecutar las pruebas en modo incógnito y deshabilitar notificaciones o ventanas emergentes del administrador de contraseñas. Este punto reforzó la importancia de controlar el entorno de ejecución para obtener resultados consistentes y evitar interferencias ajenas al sistema bajo prueba.
+También se profundizó en el uso de esperas explícitas con WaitUntil, fundamentales para asegurar estabilidad al navegar entre diferentes páginas del flujo de compra. Esto evitó errores de sincronización y mejoró la confiabilidad de los scripts.
+Al implementar validaciones mediante Questions y la instrucción Ensure, se reforzó el uso de prácticas modernas para validar estados y mensajes, logrando aserciones más claras y fáciles de interpretar en los reportes de Serenity.
+Finalmente, el proyecto permitió comprender cómo estructurar de manera profesional una suite de pruebas automatizadas para un flujo real de e‑commerce, aplicando:
+
+Abstracción de interacciones complejas mediante Screenplay
+Diseño modular y orientado a tareas
+Buenas prácticas de localización de elementos
+Configuración afinada del navegador
+Validaciones confiables y expresivas
+Un flujo E2E completo, reproducible y estable
+
+En conclusión, el ejercicio no solo permitió automatizar exitosamente el flujo solicitado, sino que también consolidó buenas prácticas de automatización moderna, reforzó el entendimiento del patrón Screenplay y demostró la capacidad para diseñar, ejecutar y validar procesos E2E con herramientas profesionales como Serenity BDD.

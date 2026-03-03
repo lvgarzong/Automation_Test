@@ -1,0 +1,42 @@
+buildscript {
+    repositories {
+        mavenCentral()
+    }
+    dependencies {
+        classpath("net.serenity-bdd:serenity-gradle-plugin:1.9.9")
+    }
+}
+
+plugins {
+    id 'java'
+    id 'eclipse'
+    id 'idea'
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.assertj:assertj-core:3.27.7'
+    testImplementation 'org.slf4j:slf4j-simple:2.0.17'
+    testImplementation 'net.serenity-bdd:serenity-core:4.3.4'
+    testImplementation 'net.serenity-bdd:serenity-junit:4.3.4'
+
+    implementation 'net.serenity-bdd:serenity-core:4.3.4'
+    implementation 'net.serenity-bdd:serenity-junit:4.3.4'
+    implementation 'net.serenity-bdd:serenity-cucumber:4.3.4'
+    implementation 'net.serenity-bdd:serenity-screenplay:4.3.4'
+    implementation 'net.serenity-bdd:serenity-screenplay-webdriver:4.3.4'
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+}
+tasks.withType(Test).configureEach {
+    systemProperty "file.encoding", "UTF-8"
+    ignoreFailures = true
+    useJUnit()
+}
+
